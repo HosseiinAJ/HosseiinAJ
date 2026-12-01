@@ -10,15 +10,24 @@ I'm passionate about writing clean code, improving application performance, and 
 
 ---
 
+
 ### 🛠 Tech Stack
 
-**Frontend Development**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css,git,docker" />
+  </a>
+</p>
 
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
+### ⚡ Additional Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" />
+</p>
+
 
 **State Management**
 
