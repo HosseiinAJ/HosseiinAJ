@@ -59,6 +59,32 @@ I'm passionate about writing clean code, improving application performance, and 
 
 ---
 
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=HosseiinAJ&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=HosseiinAJ&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
+
+---
+
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=HosseiinAJ&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+---
 ### 📫 Contact
 
 - **Email:** [hosseinaj.haj80@gmail.com](mailto:hosseinaj.haj80@gmail.com)
