@@ -1,16 +1,63 @@
-## Hi there 👋
+# Hi, I'm Hossein Alijarahi 👋
 
-<!--
-**HosseiinAJ/HosseiinAJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mid-Level Frontend Developer
 
-Here are some ideas to get you started:
+I'm a Frontend Developer with 3 years and 9 months of experience building modern, scalable, and responsive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in **React, Next.js, and TypeScript**, with experience in developing management dashboards, reservation systems, and reusable component architectures.
+
+I'm passionate about writing clean code, improving application performance, and building high-quality user interfaces.
+
+---
+
+### 🛠 Tech Stack
+
+**Frontend Development**
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+
+**State Management**
+
+- Redux
+- React Query
+
+**Tools & Technologies**
+
+- Git
+- Docker
+- ESLint
+- REST APIs
+- WebSocket
+
+---
+
+### 💼 Experience
+
+- **O2Hub (Oxygen)** — Frontend Developer
+- **HNA (Hooshmand Namaye Afzar)** — Frontend Developer
+- **Aloh** — Frontend Developer
+
+---
+
+### 🎓 Education
+
+- M.Sc. in Computer Engineering – Software Engineering (In Progress)
+- B.Sc. in Computer Engineering – Software Engineering
+
+---
+
+### 📫 Contact
+
+- **Email:** [hosseinaj.haj80@gmail.com](mailto:hosseinaj.haj80@gmail.com)
+- **Telegram:** [@Ho3ein_a_j](https://t.me/Ho3ein_a_j)
+- **Phone:** [+98 919 282 1090](tel:+989192821090)
+- **GitHub:** [@HosseiinAJ](https://github.com/HosseiinAJ)
+
+---
+
+*Always learning, building, and improving.* 🚀
+
