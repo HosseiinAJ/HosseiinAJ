@@ -58,6 +58,21 @@ I'm passionate about writing clean code, improving application performance, and 
 - B.Sc. in Computer Engineering – Software Engineering
 
 ---
+
+### 🚀 Featured Projects
+
+**Persian Restaurant Menu**
+
+A responsive Persian digital menu built with Next.js, React, and TypeScript.
+
+- 65 menu items across 8 categories
+- Shopping cart with persistent browser storage
+- Search, dark mode, and responsive RTL design
+
+[View Repository](https://github.com/HosseiinAJ/persian-restaurant-menu)
+
+---
+
 ### 📫 Contact
 
 - **Email:** [hosseinaj.haj80@gmail.com](mailto:hosseinaj.haj80@gmail.com)
