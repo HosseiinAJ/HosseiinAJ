@@ -2,7 +2,7 @@
 
 ### Mid-Level Frontend Developer
 
-I'm a Frontend Developer with 3 years and 9 months of experience building modern, scalable, and responsive web applications.
+I'm a Frontend Developer with 4 years of experience building modern, scalable, and responsive web applications.
 
 I specialize in **React, Next.js, and TypeScript**, with experience in developing management dashboards, reservation systems, and reusable component architectures.
 
