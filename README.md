@@ -71,6 +71,20 @@ A responsive Persian digital menu built with Next.js, React, and TypeScript.
 
 [View Repository](https://github.com/HosseiinAJ/persian-restaurant-menu)
 
+
+**Instagram Shop Orders**
+
+A full-stack shop management system built to manage Instagram store operations, orders, and inventory.
+
+- Product and inventory management
+- Customer and order management
+- Sales reports and dashboard analytics
+- Multi-tenant architecture with tenant isolation
+- Admin and super-admin panels
+- Public order links and store settings
+
+[View Repository](https://github.com/HosseiinAJ/instagram-shop-orders)
+
 ---
 
 ### 📫 Contact
